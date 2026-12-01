@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taksi Hesap'ı indir</title>
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#ffd271">
+<style>
+  :root{--ink:#1d1710;--soft:#5b4b38;--cream:#fff4d8;--sun:#ffc20e}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--cream);text-align:center;line-height:1.45}
+  main{width:100%;max-width:380px}
+  img{width:88px;height:88px;border-radius:22px;display:block;margin:0 auto 18px}
+  h1{font-size:26px;margin:0 0 6px}
+  p{margin:0 0 22px;color:var(--soft);font-size:16px}
+  a.btn{display:block;margin:0 0 12px;padding:15px 18px;border-radius:14px;font-size:17px;font-weight:700;text-decoration:none}
+  a.apple{background:var(--ink);color:#fff}
+  a.play{background:var(--sun);color:var(--ink)}
+  a.more{display:inline-block;margin-top:10px;color:var(--soft);font-size:14px}
+  :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <img src="assets/t-hesap/logo.png" width="88" height="88" alt="Taksi Hesap">
+  <h1>Taksi Hesap</h1>
+  <p id="msg">Taksiciler için gelir-gider, veresiye ve bakım takibi. İndirmek için mağazanı seç.</p>
+  <a class="btn apple" id="ios" href="https://apps.apple.com/tr/app/taksi-hesap/id6816997009">App Store'dan indir</a>
+  <a class="btn play" id="and" href="https://play.google.com/store/apps/details?id=com.thesap.app">Google Play'den indir</a>
+  <a class="more" href="/t-hesap">Uygulamayı tanı</a>
+</main>
+<script>
+(function () {
+  var APPLE = 'https://apps.apple.com/tr/app/taksi-hesap/id6816997009';
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.thesap.app';
+
+  // Reklamdan gelen utm_* değerlerini Play'e "referrer" olarak aktar; böylece Play Console kurulumu kampanyaya bağlar.
+  var keep = [];
+  try {
+    var q = new URLSearchParams(location.search);
+    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+      var v = q.get(k);
+      if (v) keep.push(k + '=' + encodeURIComponent(v));
+    });
+  } catch (e) {}
+  if (!keep.length) keep = ['utm_source=robu.studio', 'utm_medium=smartlink', 'utm_campaign=t-hesap'];
+  var playUrl = PLAY + '&referrer=' + encodeURIComponent(keep.join('&'));
+
+  document.getElementById('and').href = playUrl;
+
+  var ua = navigator.userAgent || '';
+  var ios = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  var android = /Android/i.test(ua);
+  var target = ios ? APPLE : (android ? playUrl : null);
+
+  if (target) {
+    document.getElementById('msg').textContent = 'Mağazaya yönlendiriliyorsun…';
+    location.replace(target);
+  }
+})();
+</script>
+</body>
+</html>
