@@ -254,16 +254,6 @@
     "es": "&copy; Robu Studio &mdash; un estudio de apps independiente.",
     "tr": "&copy; Robu Studio &mdash; bağımsız bir uygulama stüdyosu."
   },
-  "footer.privacy": {
-    "en": "Privacy policy",
-    "es": "Pol&iacute;tica de privacidad",
-    "tr": "Gizlilik politikası"
-  },
-  "footer.delete": {
-    "en": "Delete account",
-    "es": "Eliminar cuenta",
-    "tr": "Hesap silme"
-  },
   "pl.kick": {
     "en": "06 &middot; Plans",
     "es": "06 &middot; Planes",
@@ -323,10 +313,5 @@
     "en": "days",
     "es": "d&iacute;as",
     "tr": "gün"
-  },
-  "footer.terms": {
-    "en": "Terms of use",
-    "es": "T&eacute;rminos de uso",
-    "tr": "Kullanım koşulları"
   }
 }
