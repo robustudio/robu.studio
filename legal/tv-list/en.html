@@ -33,6 +33,7 @@
 <h2>Data we collect</h2>
 <ul>
   <li><strong>Account:</strong> The email address and name <strong>Google</strong> or <strong>Apple</strong> gives us when you sign in, plus your profile photo when signing in with Google. We never see or store your password — Google or Apple handles authentication. If you choose "Hide My Email" with Apple, we receive Apple's relay address rather than your real one.</li>
+  <li><strong>Date of birth:</strong> When you open a new account we ask for your date of birth (day, month, year). We use it only to apply the age limit; it does not appear on your profile and is not shown to other users. If the date shows that you are under 16, <strong>we do not keep it</strong>.</li>
   <li><strong>Profile:</strong> Display name, username, bio, profile and cover photos, any social media handles you add, and optionally a <strong>country and city</strong> you enter yourself. Location is optional and comes from your own choice, not from your device's location sensor; the app never asks for location permission.</li>
   <li><strong>App content:</strong> Your watchlists, watched episodes/movies, favorites, custom lists, ratings and reviews, notes, comments, posts and any photos you upload, stories that disappear after 24 hours, likes, club memberships and messages, follows/followers, and messages you send to other users.</li>
   <li><strong>Moderation:</strong> Users you block and reports you submit.</li>
@@ -46,6 +47,7 @@
   <li>To create your account and sign you in;</li>
   <li>To provide core features such as tracking, lists, the calendar and statistics;</li>
   <li>To power social features such as following, comments, posts, clubs and messaging;</li>
+  <li>To apply the age limit and keep the social section closed on the accounts of people under 18;</li>
   <li>To prevent abuse (blocking/reporting), find and fix errors in the app, and improve it.</li>
 </ul>
 <p>We do <strong>not</strong> sell your data to third parties for advertising.</p>
@@ -94,12 +96,17 @@
 <h2>Your rights</h2>
 <p>Depending on where you live, you may have the right to access the personal data we hold about you, to have it corrected or erased, to receive a copy in a portable format, to object to or restrict certain processing, and to lodge a complaint with your local data protection authority. Turkish users additionally hold the rights set out in Article 11 of Law No. 6698 (KVKK). To exercise any of these, email us from your account's address; account deletion is also available at any time from <strong>Profile → ⋯ → Account → Delete my account</strong>.</p>
 <p><strong>Data controller:</strong> Belemir Leşkeri, Kocaeli/Türkiye — Contact: <a href="mailto:support@robu.studio">support@robu.studio</a></p>
-<p><strong>Legal bases:</strong> We process your data to perform our contract with you (providing the app you signed up for), to meet legal obligations (moderation and abuse records), and on the basis of legitimate interests (preventing abuse, fixing errors in the app, improving the service).</p>
+<p><strong>Legal bases:</strong> We process your data to perform our contract with you (providing the app you signed up for), to meet legal obligations (moderation and abuse records, applying the age limit), and on the basis of legitimate interests (protecting children, preventing abuse, fixing errors in the app, improving the service).</p>
 
 <h2>Security</h2>
 <p>Data is encrypted in transit (HTTPS) and protected by row-level security policies, so each user can access only their own data and content made visible to them.</p>
 
 <h2>Children's privacy</h2>
+<p>A date of birth is asked for when a new account is opened:</p>
+<ul>
+  <li><strong>Under 16:</strong> no account is opened. The record created by signing in is deleted at once and the date entered is not kept. If the account had already been used, it is closed; the only thing kept on it is that it was closed because of the age limit, and that is deleted together with the account. The same device cannot try again for a day; for this, the time of the attempt is kept on that device only and is not sent to us.</li>
+  <li><strong>16 and 17:</strong> the social section (feed, comments, messages, clubs, following) stays closed until the 18th birthday and the profile is not visible to others. Watch tracking, the calendar, lists and notes are open.</li>
+</ul>
 <p>TV-List is not directed to children under 16 and does not knowingly collect data from them. If we learn that someone under 16 has opened an account, we delete the account and its data. If you think your child has opened an account, write to <a href="mailto:support@robu.studio">support@robu.studio</a>.</p>
 
 <h2 id="kvkk">KVKK Disclosure Notice</h2>
@@ -109,9 +116,9 @@
 
 <p><strong>Data processed and how it is collected:</strong> The data listed under "Data we collect" above, collected electronically while you use the app — either entered by you directly, or received automatically when you sign in with your <strong>Google or Apple</strong> account.</p>
 
-<p><strong>Purposes:</strong> Creating your account and verifying your identity; providing core services such as watch tracking, lists, notes, the calendar and statistics; running social features such as following, posts, comments and clubs; preventing abuse, fixing errors in the app and improving the service.</p>
+<p><strong>Purposes:</strong> Creating your account and verifying your identity; providing core services such as watch tracking, lists, notes, the calendar and statistics; running social features such as following, posts, comments and clubs; applying the age limit and protecting children; preventing abuse, fixing errors in the app and improving the service.</p>
 
-<p><strong>Legal grounds (KVKK Art. 5):</strong> Your data is processed because it is <em>directly related to the conclusion or performance of a contract</em> (the data required to provide the app to you), because it is <em>necessary for the controller to fulfil a legal obligation</em> (reports and moderation records), and on the basis of <em>legitimate interests, provided this does not harm your fundamental rights and freedoms</em> (preventing abuse, fixing errors in the app, improving the service).</p>
+<p><strong>Legal grounds (KVKK Art. 5):</strong> Your data is processed because it is <em>directly related to the conclusion or performance of a contract</em> (the data required to provide the app to you), because it is <em>necessary for the controller to fulfil a legal obligation</em> (reports and moderation records, applying the age limit), and on the basis of <em>legitimate interests, provided this does not harm your fundamental rights and freedoms</em> (protecting children, preventing abuse, fixing errors in the app, improving the service).</p>
 
 <p><strong>Transfers:</strong> Your data is transferred to the infrastructure providers used to deliver the service: <strong>Supabase</strong> (database, authentication and file storage), <strong>Google</strong> (sign-in, notification delivery, Google Books queries), <strong>Apple</strong> (sign-in, notification delivery), <strong>Google Play and the App Store</strong> (selling and verifying subscriptions), <strong>TMDB</strong> (show and film data — no personal data is shared), <strong>Expo/EAS</strong> (app updates and hosting the web version). Your data is never sold or marketed to third parties for advertising.</p>
 
@@ -139,6 +146,7 @@
 <h2>Your account</h2>
 <ul>
   <li>You must be <strong>at least 16 years old</strong> to create an account. If you are under 18, you may use the app, and the paid subscription in particular, only with the knowledge and permission of your parent or guardian. If your country sets a higher age limit for services of this kind, that limit applies.</li>
+  <li>You must enter your date of birth correctly when you open a new account. If you are under 18, the social section (feed, comments, messages, clubs, following) stays closed until your 18th birthday. If you entered the wrong date, write to <a href="mailto:support@robu.studio">support@robu.studio</a>.</li>
   <li>By creating an account you declare that you meet this age requirement. Where necessary we may ask you to verify your age, and we may suspend or close accounts that we learn, or reasonably suspect, belong to someone under 16. The age limit was raised from 13 to 16 on December 23, 2026 and also applies to accounts opened earlier.</li>
   <li>You are responsible for keeping your credentials safe and for activity on your account.</li>
   <li>You can permanently delete your account any time from within the app (Profile → ⋯ → Account → Delete my account).</li>
