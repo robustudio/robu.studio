@@ -298,10 +298,5 @@
     "en": "Terms of use",
     "es": "T&eacute;rminos de uso",
     "tr": "Kullanım koşulları"
-  },
-  "footer.tmdb": {
-    "en": "Show and film data provided by TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.",
-    "es": "Datos de series y pel&iacute;culas proporcionados por TMDB. Este producto usa la API de TMDB pero no est&aacute; respaldado ni certificado por TMDB.",
-    "tr": "Dizi ve film verileri TMDB tarafından sağlanır. Bu ürün TMDB API'sini kullanır ancak TMDB tarafından onaylanmış veya sertifikalandırılmış değildir."
   }
 }

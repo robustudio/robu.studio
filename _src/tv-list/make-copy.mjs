@@ -73,7 +73,6 @@ const D = {
   "footer.copyright": t("&copy; Robu Studio &mdash; an independent app studio.", "&copy; Robu Studio &mdash; un estudio de apps independiente.", "&copy; Robu Studio &mdash; bağımsız bir uygulama stüdyosu."),
   "footer.privacy": t("Privacy policy", "Pol&iacute;tica de privacidad", "Gizlilik politikası"),
   "footer.terms": t("Terms of use", "T&eacute;rminos de uso", "Kullanım koşulları"),
-  "footer.tmdb": t("Show and film data provided by TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.", "Datos de series y pel&iacute;culas proporcionados por TMDB. Este producto usa la API de TMDB pero no est&aacute; respaldado ni certificado por TMDB.", "Dizi ve film verileri TMDB tarafından sağlanır. Bu ürün TMDB API'sini kullanır ancak TMDB tarafından onaylanmış veya sertifikalandırılmış değildir."),
 };
 fs.writeFileSync(path.join(HERE, "copy.json"), JSON.stringify(D, null, 2) + "\n");
 console.log("copy.json keys:", Object.keys(D).length);
