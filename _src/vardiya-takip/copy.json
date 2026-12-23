@@ -1,0 +1,452 @@
+{
+  "meta.desc": {
+    "en": "Vardiya Takip: log your shifts, working hours, overtime and leave on your own phone. No account, no internet permission. Coming soon to Android.",
+    "es": "Vardiya Takip: registra tus turnos, horas, horas extra y permisos en tu propio móvil. Sin cuenta, sin permiso de internet. Próximamente en Android.",
+    "tr": "Vardiya Takip: vardiyanı, çalışma saatini, fazla mesaini ve izinlerini kendi telefonunda takip et. Hesap yok, internet izni yok. Yakında Android'de."
+  },
+  "nav.studio": {
+    "en": "STUDIO",
+    "es": "ESTUDIO",
+    "tr": "STÜDYO"
+  },
+  "nav.back": {
+    "en": "&larr; All apps",
+    "es": "&larr; Todas las apps",
+    "tr": "&larr; Tüm uygulamalar"
+  },
+  "hero.tag": {
+    "en": "Coming soon · Android",
+    "es": "Próximamente · Android",
+    "tr": "Yakında · Android"
+  },
+  "hero.h1": {
+    "en": "Whenever your day starts, your log is <em>there.</em>",
+    "es": "Cuando empiece tu día, tu registro <em>está ahí.</em>",
+    "tr": "Gün ne zaman başlarsa, kaydın <em>orada.</em>"
+  },
+  "hero.lead": {
+    "en": "Days, nights, rotating rosters… a shift worker's clock runs differently. Vardiya Takip keeps your hours, overtime and leave on your phone, the way your roster works.",
+    "es": "Días, noches, turnos rotativos… el reloj de quien trabaja por turnos corre distinto. Vardiya Takip guarda tus horas, horas extra y permisos en tu móvil, según tu horario.",
+    "tr": "Gündüz, gece, dönüşümlü… Vardiyalı çalışanın saati herkesinkinden farklı akar. Vardiya Takip çalışma saatini, fazla mesaini ve iznini senin düzenine göre, telefonunda tutar."
+  },
+  "hero.cta1": {
+    "en": "How it works",
+    "es": "Cómo funciona",
+    "tr": "Nasıl çalışır"
+  },
+  "hero.cta2": {
+    "en": "Privacy policy",
+    "es": "Política de privacidad",
+    "tr": "Gizlilik politikası"
+  },
+  "dial.day": {
+    "en": "DAY",
+    "es": "DÍA",
+    "tr": "GÜNDÜZ"
+  },
+  "dial.night": {
+    "en": "NIGHT",
+    "es": "NOCHE",
+    "tr": "GECE"
+  },
+  "dial.h": {
+    "en": "h",
+    "es": "h",
+    "tr": "sa"
+  },
+  "dial.break": {
+    "en": "30 min break deducted",
+    "es": "descanso de 30 min descontado",
+    "tr": "mola 30 dk düşüldü"
+  },
+  "board.eyebrow": {
+    "en": "Shift cycle",
+    "es": "Ciclo de turnos",
+    "tr": "Vardiya döngüsü"
+  },
+  "board.h2": {
+    "en": "Enter your rota once and the month <em>fills itself.</em>",
+    "es": "Introduce tu rotación una vez y el mes <em>se llena solo.</em>",
+    "tr": "Sırayı bir kez gir, ay <em>kendiliğinden</em> dolsun."
+  },
+  "board.p": {
+    "en": "Two days, two nights, two days off… If you rotate, set your pattern once. “Fill this month with the cycle” fills the empty days and leaves what you typed alone. Got it wrong? Undo.",
+    "es": "Dos días, dos noches, dos libres… Si rotas, define tu patrón una vez. «Rellenar este mes con el ciclo» completa los días vacíos y respeta lo que escribiste. ¿Te equivocaste? Deshaz.",
+    "tr": "İki gündüz, iki gece, iki gün izin… Dönüşümlü çalışıyorsan düzenini bir kez tanımla. “Bu ayı döngüyle doldur” boş günleri doldurur, elle girdiklerine dokunmaz. Yanlış olduysa geri al."
+  },
+  "board.month": {
+    "en": "February 2027",
+    "es": "Febrero 2027",
+    "tr": "Şubat 2027"
+  },
+  "board.dow": {
+    "en": "MON,TUE,WED,THU,FRI,SAT,SUN",
+    "es": "LUN,MAR,MIÉ,JUE,VIE,SÁB,DOM",
+    "tr": "PZT,SAL,ÇAR,PER,CUM,CMT,PAZ"
+  },
+  "board.sum": {
+    "en": "{d} days · {h} hours",
+    "es": "{d} días · {h} horas",
+    "tr": "{d} gün · {h} saat"
+  },
+  "board.fill": {
+    "en": "Fill this month with the cycle",
+    "es": "Rellenar este mes con el ciclo",
+    "tr": "Bu ayı döngüyle doldur"
+  },
+  "board.undo": {
+    "en": "Undo",
+    "es": "Deshacer",
+    "tr": "Geri al"
+  },
+  "board.g": {
+    "en": "Day",
+    "es": "Día",
+    "tr": "Gündüz"
+  },
+  "board.n": {
+    "en": "Night",
+    "es": "Noche",
+    "tr": "Gece"
+  },
+  "board.r": {
+    "en": "Off",
+    "es": "Libre",
+    "tr": "Boş"
+  },
+  "board.hint": {
+    "en": "Try it: press the button.",
+    "es": "Pruébalo: pulsa el botón.",
+    "tr": "Dene: düğmeye bas."
+  },
+  "card.eyebrow": {
+    "en": "Daily log",
+    "es": "Registro diario",
+    "tr": "Günlük kayıt"
+  },
+  "card.h2": {
+    "en": "Tap a day, pick your shift, <em>done.</em>",
+    "es": "Toca un día, elige tu turno, <em>listo.</em>",
+    "tr": "Güne dokun, vardiyanı seç, <em>bitti.</em>"
+  },
+  "card.p": {
+    "en": "Hours come from the shift, with the break taken off. Add overtime and a short note if you like. Annual leave, excused and unpaid leave, sick days and public holidays each get their own mark.",
+    "es": "Las horas salen del turno, con el descanso descontado. Añade horas extra y una nota si quieres. Vacaciones, permisos justificados y sin sueldo, bajas y festivos tienen su propia marca.",
+    "tr": "Saatler vardiyadan gelir, molası düşülür. İstersen fazla mesaiyi ve kısa bir not ekle. Yıllık izin, mazeret, ücretsiz izin, hastalık ve resmî tatil kendi işaretiyle durur."
+  },
+  "card.note": {
+    "en": "Made for the worker only: no manager, no approvals, nothing sent to an employer.",
+    "es": "Pensada solo para quien trabaja: sin jefe, sin aprobaciones, nada se envía al empleador.",
+    "tr": "Yalnızca çalışan kullanır: yönetici, onay akışı ya da işverene giden bir şey yok."
+  },
+  "card.app": {
+    "en": "VARDIYA TAKIP",
+    "es": "VARDIYA TAKIP",
+    "tr": "VARDİYA TAKİP"
+  },
+  "card.sub": {
+    "en": "TIMESHEET · 2026",
+    "es": "HOJA DE HORAS · 2026",
+    "tr": "PUANTAJ · 2026"
+  },
+  "card.title": {
+    "en": "December — your card",
+    "es": "Diciembre — tu tarjeta",
+    "tr": "Aralık — senin kartın"
+  },
+  "card.c1": {
+    "en": "DAY",
+    "es": "DÍA",
+    "tr": "GÜN"
+  },
+  "card.c2": {
+    "en": "IN",
+    "es": "ENTRADA",
+    "tr": "GİRİŞ"
+  },
+  "card.c3": {
+    "en": "OUT",
+    "es": "SALIDA",
+    "tr": "ÇIKIŞ"
+  },
+  "card.c4": {
+    "en": "OT",
+    "es": "HE",
+    "tr": "FM"
+  },
+  "card.off": {
+    "en": "day off",
+    "es": "día libre",
+    "tr": "hafta tatili"
+  },
+  "card.sick": {
+    "en": "SICK LEAVE",
+    "es": "BAJA",
+    "tr": "HASTALIK İZNİ"
+  },
+  "card.t1": {
+    "en": "THIS MONTH: 93 H",
+    "es": "ESTE MES: 93 H",
+    "tr": "BU AY: 93 SA"
+  },
+  "card.t2": {
+    "en": "OVERTIME 5 H",
+    "es": "HORAS EXTRA 5 H",
+    "tr": "FAZLA MESAİ 5 SA"
+  },
+  "card.stamp": {
+    "en": "SAVED",
+    "es": "GUARDADO",
+    "tr": "KAYDEDİLDİ"
+  },
+  "card.date": {
+    "en": "24 DEC",
+    "es": "24 DIC",
+    "tr": "24 ARALIK"
+  },
+  "shift.eyebrow": {
+    "en": "Your shifts",
+    "es": "Tus turnos",
+    "tr": "Vardiyaların"
+  },
+  "shift.h2": {
+    "en": "Define the shift <em>your way.</em>",
+    "es": "Define el turno <em>a tu manera.</em>",
+    "tr": "Vardiyayı <em>sen</em> tanımla."
+  },
+  "shift.p": {
+    "en": "Name, start, end, unpaid break and colour: you choose all of it. Work 23:00–07:30 with a 30-minute break and the day counts as 8 hours. The app knows Turkish public holidays: if your workplace gives the day off it fills in as a holiday, and if you work it, one extra day's pay is added.",
+    "es": "Nombre, inicio, fin, descanso sin sueldo y color: tú eliges todo. Si trabajas de 23:00 a 07:30 con 30 minutos de descanso, el día cuenta como 8 horas. La app conoce los festivos de Turquía: si tu empresa da el día libre se marca como festivo y, si trabajas, se suma el pago de un día extra.",
+    "tr": "Ad, başlangıç, bitiş, ücretsiz mola ve renk: hepsini sen seç. Gece 23:00–07:30 çalışıp 30 dakika mola veriyorsan günün 8 saat sayılır. Resmî tatilleri uygulama bilir: işyerin tatil veriyorsa gün tatil olarak dolar, çalıştıysan bir günlük ek ücret hesaba eklenir."
+  },
+  "shift.c1": {
+    "en": "Custom shifts",
+    "es": "Turnos propios",
+    "tr": "Özel vardiyalar"
+  },
+  "shift.c2": {
+    "en": "Breaks deducted",
+    "es": "Descanso descontado",
+    "tr": "Mola düşülür"
+  },
+  "shift.c3": {
+    "en": "Public holidays built in",
+    "es": "Festivos incluidos",
+    "tr": "Resmî tatiller hazır"
+  },
+  "dark.eyebrow": {
+    "en": "Night",
+    "es": "Noche",
+    "tr": "Gece"
+  },
+  "dark.h2": {
+    "en": "Easy on your eyes <em>at night.</em>",
+    "es": "Suave con tus ojos <em>de noche.</em>",
+    "tr": "Gece vardiyasında gözünü <em>yormaz.</em>"
+  },
+  "dark.p": {
+    "en": "Switch to the dark theme with one tap or let it follow your phone. A daily reminder at the time you choose asks “Did you log today?”; it's scheduled on the phone and needs no internet.",
+    "es": "Activa el tema oscuro con un toque o deja que siga a tu móvil. Un aviso diario a la hora que elijas pregunta «¿Ya registraste hoy?»; se programa en el móvil y no usa internet.",
+    "tr": "Koyu tema tek dokunuşla açılır ya da telefonuna uyar. Her gün seçtiğin saatte “Bugünü kaydettin mi?” diye hatırlatır; bildirim telefonda planlanır, internet kullanılmaz."
+  },
+  "dark.c1": {
+    "en": "Light · Dark · System",
+    "es": "Claro · Oscuro · Sistema",
+    "tr": "Açık · Koyu · Telefona göre"
+  },
+  "dark.c2": {
+    "en": "Daily reminder",
+    "es": "Aviso diario",
+    "tr": "Günlük hatırlatma"
+  },
+  "money.eyebrow": {
+    "en": "Pay · leave",
+    "es": "Pago · permisos",
+    "tr": "Kazanç · izin"
+  },
+  "money.h2": {
+    "en": "Keep the maths <em>with you.</em>",
+    "es": "La cuenta <em>la llevas tú.</em>",
+    "tr": "Hesap <em>sende</em> kalsın."
+  },
+  "money.p": {
+    "en": "Enter a monthly salary or an hourly rate and see overtime pay and an estimated net. On a monthly salary an overtime hour is 1/225 of the salary, with the premium you choose (1.5× by default).",
+    "es": "Introduce un sueldo mensual o una tarifa por hora y mira lo que suman las horas extra y un neto estimado. Con sueldo mensual, una hora extra es 1/225 del sueldo, con el recargo que elijas (1,5× por defecto).",
+    "tr": "Aylık maaşını ya da saatlik ücretini gir; fazla mesai karşılığını ve tahmini net kazancı gör. Aylık maaşta fazla mesai saati maaşın 225’te biridir, zammı sen seçersin (varsayılan ×1,5)."
+  },
+  "money.note": {
+    "en": "Estimates only; not a payslip. Net is approximated with the deduction rate you enter.",
+    "es": "Son estimaciones, no sustituyen a la nómina. El neto se aproxima con la tasa de deducción que introduces.",
+    "tr": "Tahminidir, bordronun yerine geçmez. Net, girdiğin kesinti oranıyla yaklaşık hesaplanır."
+  },
+  "money.sample": {
+    "en": "Sample data",
+    "es": "Datos de ejemplo",
+    "tr": "Örnek verilerle"
+  },
+  "money.s1": {
+    "en": "annual leave left",
+    "es": "vacaciones restantes",
+    "tr": "yıllık izin kaldı"
+  },
+  "money.s2": {
+    "en": "overtime this month",
+    "es": "horas extra este mes",
+    "tr": "fazla mesai · bu ay"
+  },
+  "money.s3": {
+    "en": "estimated net",
+    "es": "neto estimado",
+    "tr": "tahmini net"
+  },
+  "money.s4": {
+    "en": "worked this year",
+    "es": "trabajadas este año",
+    "tr": "çalışma · bu yıl"
+  },
+  "u.day": {
+    "en": "days",
+    "es": "días",
+    "tr": "gün"
+  },
+  "u.h": {
+    "en": "h",
+    "es": "h",
+    "tr": "sa"
+  },
+  "tools.h2": {
+    "en": "Month, year, all years. On paper <em>if you want.</em>",
+    "es": "Mes, año, todos los años. En papel <em>si quieres.</em>",
+    "tr": "Ay, yıl, tüm yıllar. İstersen <em>kâğıda</em> dök."
+  },
+  "tools.1.t": {
+    "en": "Statistics",
+    "es": "Estadísticas",
+    "tr": "İstatistik"
+  },
+  "tools.1.p": {
+    "en": "Days worked, normal hours, overtime, each kind of leave and the day/night split, for a month, a year or all years.",
+    "es": "Días trabajados, horas normales, horas extra, cada tipo de permiso y el reparto día/noche, por mes, año o todos los años.",
+    "tr": "Çalışılan gün, normal saat, fazla mesai, izin türleri ve gündüz/gece dağılımı; ay, yıl ve tüm yıllar için."
+  },
+  "tools.2.t": {
+    "en": "Annual leave",
+    "es": "Vacaciones",
+    "tr": "Yıllık izin"
+  },
+  "tools.2.p": {
+    "en": "Enter your entitlement and carry-over; the days left are always in view. Entitlement isn't calculated automatically.",
+    "es": "Introduce tus días y los acumulados; los que quedan siempre a la vista. El derecho no se calcula solo.",
+    "tr": "Hakkını ve devreden günü gir; kalan gün hep elinin altında. Hak kazanımı otomatik hesaplanmaz."
+  },
+  "tools.3.t": {
+    "en": "Reports",
+    "es": "Informes",
+    "tr": "Rapor"
+  },
+  "tools.3.p": {
+    "en": "Pick any date range; share it as Excel (CSV) or save it as a PDF.",
+    "es": "Elige cualquier rango de fechas; compártelo como Excel (CSV) o guárdalo en PDF.",
+    "tr": "İstediğin tarih aralığını seç; Excel (CSV) olarak paylaş ya da PDF olarak kaydet."
+  },
+  "tools.4.t": {
+    "en": "Backup",
+    "es": "Copia de seguridad",
+    "tr": "Yedek"
+  },
+  "tools.4.p": {
+    "en": "Export your records as a JSON file and import them again whenever you need.",
+    "es": "Exporta tus registros como archivo JSON e impórtalos cuando lo necesites.",
+    "tr": "Kayıtlarını JSON dosyası olarak dışa aktar, gerektiğinde içe aktar."
+  },
+  "priv.h2": {
+    "en": "Your data <em>stays on your phone.</em>",
+    "es": "Tus datos <em>se quedan en tu móvil.</em>",
+    "tr": "Verilerin cihazından <em>çıkmaz.</em>"
+  },
+  "priv.p": {
+    "en": "No account to create. The app has no internet permission, no ads and no trackers. Your records live on your phone only; the one thing that leaves is a file you export yourself.",
+    "es": "No creas ninguna cuenta. La app no tiene permiso de internet, ni anuncios, ni rastreadores. Tus registros viven solo en tu móvil; lo único que sale es un archivo que tú exportas.",
+    "tr": "Hesap açmazsın. Uygulamanın internet izni yok, reklamı ve takipçisi yok. Kayıtların yalnızca telefonunda durur; dışarı çıkan tek şey, senin dışa aktardığın dosyadır."
+  },
+  "priv.1": {
+    "en": "No account",
+    "es": "Sin cuenta",
+    "tr": "Hesap yok"
+  },
+  "priv.2": {
+    "en": "No internet permission",
+    "es": "Sin permiso de internet",
+    "tr": "İnternet izni yok"
+  },
+  "priv.3": {
+    "en": "No ads",
+    "es": "Sin anuncios",
+    "tr": "Reklam yok"
+  },
+  "priv.note": {
+    "en": "Records don't move to a new phone by themselves; export a backup first.",
+    "es": "Los registros no pasan solos a un móvil nuevo; haz una copia de seguridad antes.",
+    "tr": "Telefonunu değiştirirsen kayıtlar kendiliğinden taşınmaz; önce yedeğini al."
+  },
+  "know.h": {
+    "en": "Good to know",
+    "es": "Conviene saber",
+    "tr": "Bilmen gerekenler"
+  },
+  "know.1": {
+    "en": "The app is in Turkish.",
+    "es": "La app está en turco.",
+    "tr": "Uygulama Türkçe."
+  },
+  "know.2": {
+    "en": "It follows Turkish public holidays and labour rules.",
+    "es": "Sigue los festivos y la normativa laboral de Turquía.",
+    "tr": "Türkiye'deki resmî tatilleri ve iş mevzuatını esas alır."
+  },
+  "know.3": {
+    "en": "It's a tracking tool, not payroll or legal or financial advice.",
+    "es": "Es una herramienta de seguimiento; no es nómina ni asesoramiento legal o financiero.",
+    "tr": "Bir takip aracıdır; bordro ya da hukuki, mali danışmanlık değildir."
+  },
+  "out.h2": {
+    "en": "<em>Coming soon</em> to Google Play.",
+    "es": "<em>Pronto</em> en Google Play.",
+    "tr": "<em>Yakında</em> Google Play’de."
+  },
+  "out.p": {
+    "en": "It's in closed testing now. Follow @studio.robu for the launch.",
+    "es": "Ahora está en pruebas cerradas. Sigue a @studio.robu para el lanzamiento.",
+    "tr": "Şu an kapalı testte. Çıkış haberi için @studio.robu'yu takip et."
+  },
+  "out.btn1": {
+    "en": "Follow @studio.robu",
+    "es": "Sigue a @studio.robu",
+    "tr": "@studio.robu'yu takip et"
+  },
+  "out.btn2": {
+    "en": "Support: support@robu.studio",
+    "es": "Soporte: support@robu.studio",
+    "tr": "Destek: support@robu.studio"
+  },
+  "footer.copyright": {
+    "en": "&copy; Robu Studio &mdash; an independent app studio.",
+    "es": "&copy; Robu Studio &mdash; un estudio de apps independiente.",
+    "tr": "&copy; Robu Studio &mdash; bağımsız bir uygulama stüdyosu."
+  },
+  "footer.privacy": {
+    "en": "Privacy policy",
+    "es": "Política de privacidad",
+    "tr": "Gizlilik politikası"
+  },
+  "footer.terms": {
+    "en": "Terms of use",
+    "es": "Términos de uso",
+    "tr": "Kullanım koşulları"
+  },
+  "footer.delete": {
+    "en": "Data deletion",
+    "es": "Eliminación de datos",
+    "tr": "Veri silme"
+  }
+}
