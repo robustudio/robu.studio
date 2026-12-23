@@ -130,9 +130,9 @@
     "tr": "Güne dokun, vardiyanı seç, <em>bitti.</em>"
   },
   "card.p": {
-    "en": "Hours come from the shift, with the break taken off. Add overtime and a short note if you like. Annual leave, excused and unpaid leave, sick days and public holidays each get their own mark.",
-    "es": "Las horas salen del turno, con el descanso descontado. Añade horas extra y una nota si quieres. Vacaciones, permisos justificados y sin sueldo, bajas y festivos tienen su propia marca.",
-    "tr": "Saatler vardiyadan gelir, molası düşülür. İstersen fazla mesaiyi ve kısa bir not ekle. Yıllık izin, mazeret, ücretsiz izin, hastalık ve resmî tatil kendi işaretiyle durur."
+    "en": "Hours come from the shift, with the break taken off. Add overtime as hours or as a start and end time, plus a short note if you like. Annual leave, excused and unpaid leave, sick days and public holidays each get their own mark.",
+    "es": "Las horas salen del turno, con el descanso descontado. Añade las horas extra como número de horas o con hora de inicio y fin, y una nota si quieres. Vacaciones, permisos justificados y sin sueldo, bajas y festivos tienen su propia marca.",
+    "tr": "Saatler vardiyadan gelir, molası düşülür. Fazla mesaiyi saat olarak ya da başlangıç ve bitiş saatiyle ekle, istersen kısa bir not düş. Yıllık izin, mazeret, ücretsiz izin, hastalık ve resmî tatil kendi işaretiyle durur."
   },
   "card.note": {
     "en": "Made for the worker only: no manager, no approvals, nothing sent to an employer.",
@@ -215,9 +215,9 @@
     "tr": "Vardiyayı <em>sen</em> tanımla."
   },
   "shift.p": {
-    "en": "Name, start, end, unpaid break and colour: you choose all of it. Work 23:00–07:30 with a 30-minute break and the day counts as 8 hours. The app knows Turkish public holidays: if your workplace gives the day off it fills in as a holiday, and if you work it, one extra day's pay is added.",
-    "es": "Nombre, inicio, fin, descanso sin sueldo y color: tú eliges todo. Si trabajas de 23:00 a 07:30 con 30 minutos de descanso, el día cuenta como 8 horas. La app conoce los festivos de Turquía: si tu empresa da el día libre se marca como festivo y, si trabajas, se suma el pago de un día extra.",
-    "tr": "Ad, başlangıç, bitiş, ücretsiz mola ve renk: hepsini sen seç. Gece 23:00–07:30 çalışıp 30 dakika mola veriyorsan günün 8 saat sayılır. Resmî tatilleri uygulama bilir: işyerin tatil veriyorsa gün tatil olarak dolar, çalıştıysan bir günlük ek ücret hesaba eklenir."
+    "en": "Name, start, end, unpaid break and colour: you choose all of it, or start from a ready-made shift such as 12-hour day or night. Work 23:00–07:30 with a 30-minute break and the day counts as 8 hours. A split shift, two work periods in one day, works too. The app knows Turkish public holidays: if your workplace gives the day off it fills in as a holiday, and if you work it, one extra day’s pay is added.",
+    "es": "Nombre, inicio, fin, descanso sin sueldo y color: tú eliges todo, o partes de un turno ya hecho, como 12 horas de día o de noche. Si trabajas de 23:00 a 07:30 con 30 minutos de descanso, el día cuenta como 8 horas. También hay turnos partidos: dos tramos de trabajo en el mismo día. La app conoce los festivos de Turquía: si tu empresa da el día libre se marca como festivo y, si trabajas, se suma el pago de un día extra.",
+    "tr": "Ad, başlangıç, bitiş, ücretsiz mola ve renk: hepsini sen seç ya da “12 saat gündüz”, “12 saat gece” gibi hazır bir vardiyadan başla. Gece 23:00–07:30 çalışıp 30 dakika mola veriyorsan günün 8 saat sayılır. Gün içinde iki parçalı (bölünmüş) vardiya da girilebilir. Resmî tatilleri uygulama bilir: işyerin tatil veriyorsa gün tatil olarak dolar, çalıştıysan bir günlük ek ücret hesaba eklenir."
   },
   "shift.c1": {
     "en": "Custom shifts",
@@ -245,9 +245,9 @@
     "tr": "Gece vardiyasında gözünü <em>yormaz.</em>"
   },
   "dark.p": {
-    "en": "Switch to the dark theme with one tap or let it follow your phone. A daily reminder at the time you choose asks “Did you log today?”; it's scheduled on the phone and needs no internet.",
-    "es": "Activa el tema oscuro con un toque o deja que siga a tu móvil. Un aviso diario a la hora que elijas pregunta «¿Ya registraste hoy?»; se programa en el móvil y no usa internet.",
-    "tr": "Koyu tema tek dokunuşla açılır ya da telefonuna uyar. Her gün seçtiğin saatte “Bugünü kaydettin mi?” diye hatırlatır; bildirim telefonda planlanır, internet kullanılmaz."
+    "en": "Switch to the dark theme with one tap or let it follow your phone. A daily reminder at the time you choose asks “Did you log today?”, and an alert can come 15 minutes to 3 hours before each shift starts. Both are scheduled on the phone and need no internet.",
+    "es": "Activa el tema oscuro con un toque o deja que siga a tu móvil. Un aviso diario a la hora que elijas pregunta «¿Ya registraste hoy?», y puede llegar otro entre 15 minutos y 3 horas antes de cada turno. Ambos se programan en el móvil y no usan internet.",
+    "tr": "Koyu tema tek dokunuşla açılır ya da telefonuna uyar. Her gün seçtiğin saatte “Bugünü kaydettin mi?” diye hatırlatır; istersen her vardiyadan 15 dakika ile 3 saat önce de haber verir. Bildirimler telefonda planlanır, internet kullanılmaz."
   },
   "dark.c1": {
     "en": "Light · Dark · System",
@@ -315,9 +315,9 @@
     "tr": "sa"
   },
   "tools.h2": {
-    "en": "Month, year, all years. On paper <em>if you want.</em>",
-    "es": "Mes, año, todos los años. En papel <em>si quieres.</em>",
-    "tr": "Ay, yıl, tüm yıllar. İstersen <em>kâğıda</em> dök."
+    "en": "Month, year, all years. On paper, <em>on your home screen.</em>",
+    "es": "Mes, año, todos los años. En papel, <em>en tu pantalla de inicio.</em>",
+    "tr": "Ay, yıl, tüm yıllar. Kâğıtta, <em>ana ekranında.</em>"
   },
   "tools.1.t": {
     "en": "Statistics",
@@ -365,9 +365,9 @@
     "tr": "Verilerin cihazından <em>çıkmaz.</em>"
   },
   "priv.p": {
-    "en": "No account to create. The app has no internet permission, no ads and no trackers. Your records live on your phone only; the one thing that leaves is a file you export yourself.",
-    "es": "No creas ninguna cuenta. La app no tiene permiso de internet, ni anuncios, ni rastreadores. Tus registros viven solo en tu móvil; lo único que sale es un archivo que tú exportas.",
-    "tr": "Hesap açmazsın. Uygulamanın internet izni yok, reklamı ve takipçisi yok. Kayıtların yalnızca telefonunda durur; dışarı çıkan tek şey, senin dışa aktardığın dosyadır."
+    "en": "No account to create. The app has no internet permission, no ads and no trackers. Your records live on your phone only; the only things that leave are files you export or share yourself.",
+    "es": "No creas ninguna cuenta. La app no tiene permiso de internet, ni anuncios, ni rastreadores. Tus registros viven solo en tu móvil; lo único que sale son los archivos que tú exportas o compartes.",
+    "tr": "Hesap açmazsın. Uygulamanın internet izni yok, reklamı ve takipçisi yok. Kayıtların yalnızca telefonunda durur; dışarı çıkan tek şey, senin dışa aktardığın ya da paylaştığın dosyalardır."
   },
   "priv.1": {
     "en": "No account",
@@ -448,5 +448,55 @@
     "en": "Data deletion",
     "es": "Eliminación de datos",
     "tr": "Veri silme"
+  },
+  "shift.c4": {
+    "en": "Split shifts",
+    "es": "Turnos partidos",
+    "tr": "Bölünmüş vardiya"
+  },
+  "dark.c3": {
+    "en": "Pre-shift alert",
+    "es": "Aviso antes del turno",
+    "tr": "Vardiya öncesi uyarı"
+  },
+  "tools.5.t": {
+    "en": "Today and widget",
+    "es": "Hoy y widget",
+    "tr": "Bugün ve widget"
+  },
+  "tools.5.p": {
+    "en": "The Today card shows your shift and how long until it starts or ends, with the next seven days beneath. A home-screen widget keeps it in sight.",
+    "es": "La tarjeta Hoy muestra tu turno y cuánto falta para que empiece o termine, con los próximos siete días debajo. Un widget en la pantalla de inicio lo mantiene a la vista.",
+    "tr": "Bugün kartı vardiyanı ve başlamasına ya da bitmesine ne kadar kaldığını, altında önümüzdeki yedi günü gösterir. Ana ekran widget’ı hepsini gözünün önünde tutar."
+  },
+  "tools.6.t": {
+    "en": "Quick fill",
+    "es": "Relleno rápido",
+    "tr": "Hızlı doldurma"
+  },
+  "tools.6.p": {
+    "en": "Pick a shift, then tap the days on the calendar. Every tap is saved at once, and Undo steps back.",
+    "es": "Elige un turno y toca los días del calendario. Cada toque se guarda al instante y «Deshacer» da un paso atrás.",
+    "tr": "Bir vardiya seç, takvimde günlere dokun. Her dokunuş hemen kaydedilir; “Geri al” bir adım geri götürür."
+  },
+  "tools.7.t": {
+    "en": "Legal limits",
+    "es": "Límites legales",
+    "tr": "Yasal sınırlar"
+  },
+  "tools.7.p": {
+    "en": "Checks your own records against 270 overtime hours a year, 11 hours a day and 45 hours a week. A rough check, not legal advice.",
+    "es": "Compara tus registros con 270 horas extra al año, 11 horas al día y 45 a la semana. Es una comprobación orientativa, no asesoramiento legal.",
+    "tr": "Kendi kayıtlarını yılda 270 saat fazla mesai, günde 11 ve haftada 45 saat sınırlarıyla karşılaştırır. Yaklaşık bir kontroldür, hukuki görüş değildir."
+  },
+  "tools.8.t": {
+    "en": "Share your month",
+    "es": "Comparte tu mes",
+    "tr": "Ayı paylaş"
+  },
+  "tools.8.p": {
+    "en": "Send the month as a picture, or add your shifts and leave to Google Calendar as an .ics file. You choose where the file goes.",
+    "es": "Envía el mes como imagen, o añade tus turnos y permisos a Google Calendar con un archivo .ics. Tú eliges adónde va el archivo.",
+    "tr": "Ayı resim olarak gönder ya da vardiya ve izinlerini .ics dosyasıyla Google Takvim’e ekle. Dosyanın nereye gideceğine sen karar verirsin."
   }
 }
