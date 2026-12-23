@@ -21,3 +21,5 @@ HTML in the repo root; this folder only holds what is needed to change those pag
 
 Taksi Hesap (T-Hesap) is now called **Taksi Hesap**; the file names (`t-hesap.html`, `legal/t-hesap/`) stay as they are
 because store listings link to them.
+
+> **Taksi Hesap Filo page is off the site (2026-12-24)**: the app is not published yet, so `taksi-filo.html`, its hub tile/card and its legal pages were removed. Everything needed to bring it back is kept: `_src/taksi-filo/` (rebuild with `node _src/taksi-filo/build.mjs`; add the three footer legal links + their per-language script lines again), `assets/taksi-filo/`, `assets/hub/filo-*.jpg`, `icons/s/taksi-filo.webp`, and the git history (`git show 2c45e94` and the commit after it). The legal sources are in `robu-legal/taksi-filo/`.
