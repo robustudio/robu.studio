@@ -15,9 +15,9 @@
     "tr": "&larr; Tüm uygulamalar"
   },
   "hero.eyebrow": {
-    "en": "In development &middot; try it on the web",
-    "es": "En desarrollo &middot; pru&eacute;bala en la web",
-    "tr": "Geliştiriliyor · web'de dene"
+    "en": "Coming soon &middot; Android &amp; iOS",
+    "es": "Muy pronto &middot; Android e iOS",
+    "tr": "Yakında · Android ve iOS"
   },
   "hero.h1": {
     "en": "One app for the <em>whole workshop.</em>",
@@ -28,11 +28,6 @@
     "en": "Draw colourwork charts and see them knitted. Preview crochet in 3D. Draft life-size sewing patterns. Keep every project in one place.",
     "es": "Dibuja patrones de colores y m&iacute;ralos tejidos. Mira el crochet en 3D. Traza patrones de costura a tama&ntilde;o real. Todos tus proyectos en un solo lugar.",
     "tr": "Renkli örgü şemaları çiz, örülmüş halini gör. Tığ işini 3B'de önizle. Gerçek boyutlu dikiş kalıbı çıkar. Bütün projelerin tek yerde dursun."
-  },
-  "cta.web": {
-    "en": "Try Yip on the web",
-    "es": "Prueba Yip en la web",
-    "tr": "Yip'i web'de dene"
   },
   "cta.follow": {
     "en": "Follow @studio.robu",
@@ -180,9 +175,9 @@
     "tr": "Her proje, <em>her yumak.</em>"
   },
   "k4.sub": {
-    "en": "Track status, progress, notes, photos and row counters. Keep a yarn stash and a shopping list, and see how much yarn a chart needs.",
-    "es": "Sigue el estado, el progreso, notas, fotos y contadores de vueltas. Lleva un inventario de lana y una lista de compras, y calcula cu&aacute;nta lana necesita un patr&oacute;n.",
-    "tr": "Durum, ilerleme, not, fotoğraf ve sıra sayaçlarını takip et. İplik stoğu ve alışveriş listesi tut, bir şemanın ne kadar iplik gerektirdiğini gör."
+    "en": "Track status, progress, notes, photos and row counters. Add your own yarns with colour, brand, name and photo, keep a shopping list, and see how much yarn a chart needs.",
+    "es": "Sigue el estado, el progreso, notas, fotos y contadores de vueltas. Añade tus propios hilos con color, marca, nombre y foto, guarda una lista de la compra y mira cuánto hilo necesita un diagrama.",
+    "tr": "Durum, ilerleme, not, fotoğraf ve sıra sayaçlarını takip et. Kendi ipliklerini renk, marka, ad ve fotoğrafla ekle, alışveriş listesi tut, bir şemanın ne kadar iplik gerektirdiğini gör."
   },
   "k5.kick": {
     "en": "05 &middot; Community",
@@ -220,19 +215,14 @@
     "tr": "İçeriye bir bakış."
   },
   "o.h2": {
-    "en": "Try Yip in your browser.",
-    "es": "Prueba Yip en tu navegador.",
-    "tr": "Yip'i tarayıcında dene."
+    "en": "Coming soon to your phone.",
+    "es": "Muy pronto en tu móvil.",
+    "tr": "Yakında telefonunda."
   },
   "o.sub": {
-    "en": "The web app is open now. The Android and iOS apps are in development.",
-    "es": "La app web ya est&aacute; abierta. Las apps de Android e iOS est&aacute;n en desarrollo.",
-    "tr": "Web uygulaması şimdi açık. Android ve iOS uygulamaları geliştiriliyor."
-  },
-  "o.btn1": {
-    "en": "Open Yip on the web",
-    "es": "Abrir Yip en la web",
-    "tr": "Yip'i web'de aç"
+    "en": "Yip is on its way to Android and iPhone. Follow us to hear it first.",
+    "es": "Yip llegará pronto a Android y iPhone. Síguenos para enterarte primero.",
+    "tr": "Yip, Android ve iPhone’a geliyor. İlk sen duymak için bizi takip et."
   },
   "o.btn2": {
     "en": "Follow @studio.robu for updates",
